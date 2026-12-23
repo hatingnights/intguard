@@ -107,6 +107,14 @@ int main() {
 
 <br />
 
+## Showcase
+
+<div align="center">
+<img src="docs/images/demo.svg" alt="intguard example output: tamper detected and rejected, then recovered with set()" width="582" />
+</div>
+
+<br />
+
 ## API Reference
 
 | Method | Description |
